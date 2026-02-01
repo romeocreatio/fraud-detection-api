@@ -12,19 +12,34 @@ Livrée sous forme d’un conteneur Docker exécutable.
 ---
 
 ## Architecture
+
 fraud-api/
+
     app/
+    
         main.py # API FastAPI
+        
         schemas.py # contrats d'entrée/sortie
+        
         inference.py # moteur d'inférence (charge artefacts + predict)
+        
     models/
+    
         model.joblib
+        
         config.json
+        
         features.json
+        
         metadata.json
+
+    
     tests/
+    
     Dockerfile
+    
     requirements.txt
+    
     requirements-dev.txt
 
 ---
