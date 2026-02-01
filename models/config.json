@@ -1,0 +1,12 @@
+{
+  "model_version": "rf_pipeline_v1",
+  "default_scenario": "scenario_B_customer",
+  "thresholds": {
+    "scenario_A_security": 0.2,
+    "scenario_B_customer": 0.5
+  },
+  "labels": {
+    "fraud": "Fraude",
+    "ok": "OK"
+  }
+}

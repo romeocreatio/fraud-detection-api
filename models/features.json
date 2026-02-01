@@ -1,0 +1,6 @@
+{
+  "numeric": ["amt", "lat", "long", "merch_lat", "merch_long", "city_pop"],
+  "categorical": ["merchant", "category", "gender", "city", "state", "job"],
+  "required": ["amt", "lat", "long", "merch_lat", "merch_long", "city_pop", "merchant", "category", "gender", "city", "state", "job"],
+  "forbidden": ["is_fraud", "cc_num", "trans_num", "first", "last", "street", "unix_time", "trans_date_trans_time"]
+}
