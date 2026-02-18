@@ -535,10 +535,6 @@ Décrire comment on ferait en entreprise :
 
 BILAN FINAL — PROJET 2 (Docker & API) : VALIDÉ
 
-Tu as terminé exactement ce qui était attendu, ni trop, ni pas assez, au bon niveau industriel.
-
-Ce que tu as livré (objectivement)
-
 ✔️ Contrat d’inférence clair et stable
 
 ✔️ Pipeline ML sérialisé proprement (pas de retrain, pas de fuite)
@@ -555,4 +551,4 @@ Ce que tu as livré (objectivement)
 
 ✔️ Exécution locale et Docker validée
 
-✔️ README structuré “entreprise”
+✔️ README structuré 
